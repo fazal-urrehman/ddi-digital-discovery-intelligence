@@ -49,3 +49,63 @@ A product record contains verified details such as name, category, price, availa
 The v1.0 research and architecture reference covers 12 discovery areas, data modeling, distribution, validation and learning. This repository is a public portfolio overview, not a production-ready implementation or evidence of ranking, traffic or conversion improvements. External discovery systems independently determine selection and ranking.
 
 **Author:** Fazal ur Rehman · [GitHub profile](https://github.com/fazal-urrehman)
+
+## Current Framework Version
+
+![Version](https://img.shields.io/badge/version-1.0.1-blue)
+![Discovery Domains](https://img.shields.io/badge/discovery_domains-12-blue)
+![Research](https://img.shields.io/badge/research-104_pages-blue)
+![Integrity](https://img.shields.io/badge/package_integrity-verified-success)
+
+| Property | Value |
+|---|---|
+| Framework | Digital Discovery Intelligence |
+| Version | 1.0.1 |
+| Package size | 833.92 KB |
+| Research documentation | 104 pages |
+| Discovery domains | 12 |
+| Baseline channel rules | 30 |
+
+### Discovery Domains
+
+1. Search Engine Optimization (SEO)
+2. Generative Engine Optimization (GEO)
+3. Answer Engine Optimization (AEO)
+4. Social Media Optimization (SMO)
+5. Social Search Optimization (SSO)
+6. Recommendation Optimization (RO)
+7. Entity Optimization (EO)
+8. Visual Search Optimization (VSO)
+9. Video SEO
+10. Voice SEO
+11. Product Discovery Optimization (PDO)
+12. Agent Discoverability (AD)
+
+### Core Architecture
+
+- **Knowledge:** Original information and evidence.
+- **Distribution:** Mapping and information delivery.
+- **Integrity:** Validation and output correction.
+- **Intelligence:** Observation and continuous improvement.
+
+### Engineering Focus
+
+- Single source of truth
+- Structured information architecture
+- Conditional channel execution
+- Automated output validation
+- Database and entity relationships
+- Lightweight host integration
+- Evidence-driven discovery strategies
+
+### Package Verification
+
+Uploaded package size and SHA-256 integrity
+have been verified.
+
+Search ranking and discovery improvements are
+not guaranteed by package integrity verification.
+
+The complete package is currently retained as a
+non-public release draft. This repository provides
+public research and architecture documentation.
